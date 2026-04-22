@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dileğimsin Kuaför | Eyüp Yeşilpınar Kadın Kuaförü</title>
+  <meta name="description" content="Eyüp Yeşilpınar'da saç boyama, ombre, kesim, keratin bakım, gelin saçı, cilt bakım, lazer ve G5 hizmetleri sunan Dileğimsin Kuaför için premium ve randevu odaklı web sitesi." />
+  <meta name="theme-color" content="#0b0b10" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#08090d;
+      --bg-soft:#11131a;
+      --panel:#11141c;
+      --panel-2:#151923;
+      --text:#f7f1ea;
+      --muted:#d5cdc3;
+      --line:rgba(255,255,255,.08);
+      --gold:#dfba8b;
+      --gold-2:#f6dec0;
+      --rose:#f0b8c9;
+      --glow:0 18px 50px rgba(0,0,0,.35);
+      --radius:24px;
+      --max:1240px;
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:'Inter',system-ui,sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(circle at 12% 18%, rgba(223,186,139,.12), transparent 28%),
+        radial-gradient(circle at 85% 12%, rgba(240,184,201,.10), transparent 24%),
+        radial-gradient(circle at 76% 70%, rgba(223,186,139,.08), transparent 26%),
+        linear-gradient(180deg,#06070a 0%, #0b0d12 42%, #090b0f 100%);
+      overflow-x:hidden;
+    }
+
+    body::before{
+      content:"";
+      position:fixed;
+      inset:0;
+      pointer-events:none;
+      background-image:
+        radial-gradient(2px 2px at 8% 14%, rgba(255,255,255,.95), transparent),
+        radial-gradient(2px 2px at 15% 62%, rgba(255,255,255,.75), transparent),
+        radial-gradient(1.5px 1.5px at 24% 34%, rgba(255,255,255,.88), transparent),
+        radial-gradient(2px 2px at 31% 82%, rgba(255,255,255,.7), transparent),
+        radial-gradient(1.5px 1.5px at 41% 18%, rgba(255,255,255,.9), transparent),
+        radial-gradient(2px 2px at 52% 56%, rgba(255,255,255,.72), transparent),
+        radial-gradient(1.5px 1.5px at 63% 28%, rgba(255,255,255,.86), transparent),
+        radial-gradient(2px 2px at 72% 74%, rgba(255,255,255,.74), transparent),
+        radial-gradient(1.5px 1.5px at 84% 24%, rgba(255,255,255,.84), transparent),
+        radial-gradient(2px 2px at 92% 62%, rgba(255,255,255,.7), transparent);
+      animation:twinkle 1.3s infinite alternate;
+      opacity:.8;
+      z-index:0;
+    }
+
+    body::after{
+      content:"";
+      position:fixed;
+      inset:0;
+      pointer-events:none;
+      background:
+        radial-gradient(circle at 30% 30%, rgba(255,255,255,.05), transparent 22%),
+        radial-gradient(circle at 72% 66%, rgba(255,255,255,.04), transparent 24%);
+      mix-blend-mode:screen;
+      animation:nebula 12s ease-in-out infinite alternate;
+      z-index:0;
+    }
+
+    .container{width:min(calc(100% - 32px), var(--max));margin-inline:auto;position:relative;z-index:2}
+    a{text-decoration:none;color:inherit}
+    img{max-width:100%;display:block}
+
+    .nav-wrap{
+      position:sticky;top:0;z-index:80;
+      background:rgba(8,10,14,.46);
+      backdrop-filter:blur(18px);
+      border-bottom:1px solid rgba(255,255,255,.08);
+      transition:transform .35s ease, background .35s ease, box-shadow .35s ease;
+    }
+    .nav-wrap.hide{transform:translateY(-100%)}
+    .nav-wrap.scrolled{background:rgba(8,10,14,.78);box-shadow:0 18px 40px rgba(0,0,0,.3)}
+    .nav{
+      min-height:78px;
+      display:flex;align-items:center;justify-content:space-between;gap:18px;
+    }
+    .brand{display:flex;align-items:center;gap:14px}
+    .brand-mark{
+      width:48px;height:48px;border-radius:16px;
+      background:linear-gradient(135deg, rgba(223,186,139,.22), rgba(240,184,201,.12));
+      border:1px solid rgba(255,255,255,.1);
+      box-shadow:0 10px 26px rgba(0,0,0,.28), inset 0 1px 0 rgba(255,255,255,.08);
+      display:grid;place-items:center;font-family:'Cormorant Garamond',serif;font-size:1.4rem;color:var(--gold-2)
+    }
+    .brand-text strong{display:block;font-size:1.05rem;letter-spacing:.04em}
+    .brand-text span{display:block;font-size:.75rem;color:var(--muted);letter-spacing:.18em;text-transform:uppercase}
+    .nav-links{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+    .nav-links a{font-size:.93rem;color:#efe5d8;opacity:.88;transition:.25s ease}
+    .nav-links a:hover{opacity:1;color:var(--gold-2)}
+
+    .nav-cta{display:flex;align-items:center;gap:12px}
+
+    .btn{
+      min-height:54px;padding:0 22px;border-radius:999px;border:1px solid transparent;
+      display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:700;
+      transition:transform .32s ease, box-shadow .32s ease, border-color .32s ease, background .32s ease;
+      cursor:pointer;white-space:nowrap
+    }
+    .btn:hover{transform:translateY(-4px) scale(1.02)}
+    .btn-primary{
+      color:#120f0a;
+      background:linear-gradient(135deg,var(--gold-2),var(--gold),#f7e5c8,var(--gold));
+      background-size:220% 220%;
+      box-shadow:0 16px 38px rgba(223,186,139,.22), inset 0 1px 0 rgba(255,255,255,.55), 0 0 32px rgba(223,186,139,.14);
+      animation:shimmerFlow 6s ease infinite;
+    }
+    .btn-outline{
+      color:var(--text);
+      border-color:rgba(255,255,255,.12);
+      background:linear-gradient(135deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+      box-shadow:0 12px 30px rgba(0,0,0,.22), 0 0 22px rgba(255,255,255,.03);
+    }
+
+    .hero{padding:34px 0 18px;position:relative}
+    .hero-grid{display:grid;grid-template-columns:1.16fr .84fr;gap:22px;align-items:stretch}
+    .glass{
+      background:linear-gradient(180deg, rgba(20,23,32,.76), rgba(12,14,20,.9));
+      border:1px solid rgba(255,255,255,.08);
+      box-shadow:var(--glow), inset 0 1px 0 rgba(255,255,255,.06);
+      backdrop-filter:blur(14px);
+    }
+    .hero-main{
+      min-height:760px;border-radius:34px;padding:42px;position:relative;overflow:hidden;isolation:isolate;
+      display:flex;flex-direction:column;justify-content:flex-end;
+      box-shadow:0 38px 90px rgba(0,0,0,.42);
+      transform-style:preserve-3d;
+    }
+    .hero-main::before{
+      content:"";position:absolute;inset:0;z-index:-2;
+      background:
+        linear-gradient(180deg, rgba(4,5,8,.12) 0%, rgba(7,9,13,.52) 34%, rgba(7,9,13,.84) 64%, rgba(7,9,13,.97) 100%),
+        url('https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      transform:scale(1.07);
+      animation:heroZoom 14s ease-in-out infinite alternate;
+    }
+    .hero-main::after{
+      content:"";position:absolute;right:-90px;bottom:-120px;width:430px;height:430px;z-index:-1;
+      background:radial-gradient(circle, rgba(223,186,139,.42), transparent 62%);
+      animation:heroPulse 4s ease-in-out infinite;
+    }
+    .shooting-stars{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+    .shooting-stars span{
+      position:absolute;width:340px;height:2px;opacity:0;transform:rotate(-28deg);
+      background:linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,1), rgba(223,186,139,0));
+      filter:drop-shadow(0 0 18px rgba(255,255,255,.82)) drop-shadow(0 0 30px rgba(223,186,139,.55));
+      animation:starFly 2.15s linear infinite;
+    }
+    .shooting-stars span:nth-child(1){top:7%;right:8%;animation-delay:.15s}
+    .shooting-stars span:nth-child(2){top:13%;right:18%;animation-delay:.5s}
+    .shooting-stars span:nth-child(3){top:10%;right:34%;animation-delay:.9s}
+    .shooting-stars span:nth-child(4){top:19%;right:48%;animation-delay:1.2s}
+    .shooting-stars span:nth-child(5){top:6%;right:62%;animation-delay:1.45s}
+    .shooting-stars span:nth-child(6){top:22%;right:24%;animation-delay:1.72s}
+    .shooting-stars span:nth-child(7){top:28%;right:54%;animation-delay:1.98s}
+    .shooting-stars span:nth-child(8){top:15%;right:73%;animation-delay:2.22s}
+    .shooting-stars span:nth-child(9){top:32%;right:10%;animation-delay:2.48s}
+    .shooting-stars span:nth-child(10){top:4%;right:82%;animation-delay:2.7s}
+    .shooting-stars span:nth-child(11){top:26%;right:67%;animation-delay:1.06s}
+    .shooting-stars span:nth-child(12){top:35%;right:38%;animation-delay:2.9s}
+
+    .eyebrow{
+      display:inline-flex;align-items:center;gap:10px;padding:10px 16px;border-radius:999px;
+      border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.05);
+      font-size:.84rem;font-weight:700;color:#f3e6d7;letter-spacing:.12em;text-transform:uppercase
+    }
+    .eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 18px rgba(223,186,139,.8)}
+
+    .hero h1{
+      margin:18px 0 0;font-family:'Cormorant Garamond',serif;font-size:clamp(3.6rem,6vw,6.4rem);line-height:.9;max-width:10ch;
+      color:#fff;text-shadow:0 10px 28px rgba(0,0,0,.34);position:relative;animation:fadeRise .9s cubic-bezier(.22,1,.36,1) both
+    }
+    .hero h1::after{content:"";position:absolute;left:0;bottom:-12px;width:180px;height:2px;background:linear-gradient(90deg, rgba(246,222,192,.95), rgba(246,222,192,0));box-shadow:0 0 22px rgba(246,222,192,.42);animation:shimmerFlow 5s linear infinite}
+    .hero h1 span{
+      display:block;background:linear-gradient(90deg,#fff6ea,var(--gold-2),#fff6ea);
+      background-size:200% 200%;-webkit-background-clip:text;background-clip:text;color:transparent;
+      animation:shimmerFlow 7s ease infinite
+    }
+    .hero .note{
+      display:inline-block;margin-top:22px;font-family:'Caveat',cursive;font-size:2rem;color:#f4dbc4;letter-spacing:.03em;
+      text-shadow:0 8px 18px rgba(0,0,0,.35);animation:fadeRise 1.18s cubic-bezier(.22,1,.36,1) both .1s
+    }
+    .hero p{
+      margin:18px 0 0;max-width:670px;line-height:1.95;color:#f8f2ea;font-size:1.06rem;font-weight:500;
+      padding:18px 20px;border-radius:20px;background:linear-gradient(180deg, rgba(7,9,13,.68), rgba(7,9,13,.42));
+      border:1px solid rgba(255,255,255,.10);box-shadow:0 14px 40px rgba(0,0,0,.24), 0 0 30px rgba(223,186,139,.07);
+      backdrop-filter:blur(10px);animation:fadeRise 1.15s cubic-bezier(.22,1,.36,1) both .14s
+    }
+    .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px;animation:fadeRise 1.25s cubic-bezier(.22,1,.36,1) both .22s}
+    .hero-actions .btn{min-height:62px;padding-inline:26px}
+    .hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px;max-width:760px;animation:fadeRise 1.35s cubic-bezier(.22,1,.36,1) both .3s}
+    .stat{
+      padding:18px 16px;border-radius:18px;background:linear-gradient(180deg, rgba(255,255,255,.09), rgba(255,255,255,.045));
+      border:1px solid rgba(255,255,255,.10);box-shadow:inset 0 1px 0 rgba(255,255,255,.06);
+      animation:slowFloat 5.5s ease-in-out infinite, statGlow 4.6s ease-in-out infinite;
+    }
+    .stat:nth-child(2){animation-delay:.5s,.8s}
+    .stat:nth-child(3){animation-delay:1s,1.4s}
+    .stat strong{display:block;font-size:1.78rem;color:#fff;font-family:'Cormorant Garamond',serif;letter-spacing:.04em}
+    .stat span{display:block;margin-top:4px;color:#e6ddd2;font-size:.94rem;line-height:1.6}
+
+    .hero-side{display:grid;grid-template-rows:auto auto 1fr;gap:22px}
+    .panel{padding:28px;border-radius:28px;position:relative;overflow:hidden}
+    .panel::before{
+      content:"";position:absolute;inset:-1px;opacity:0;
+      background:linear-gradient(120deg, transparent 0%, rgba(255,255,255,.07) 40%, rgba(223,186,139,.12) 50%, transparent 60%);
+      transform:translateX(-120%);
+      transition:opacity .3s ease;
+    }
+    .panel:hover::before{opacity:1;animation:borderDance 1.15s ease}
+    .panel h3{margin:0;font-size:1.55rem;font-family:'Cormorant Garamond',serif}
+    .panel p{margin:12px 0 0;color:#d9d1c8;line-height:1.84;font-size:.99rem}
+    .mini-list{display:grid;gap:14px;margin-top:18px}
+    .mini-block{padding:16px 18px;border-radius:18px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.06)}
+    .mini-block strong{display:block;font-size:.95rem;color:#fff;margin-bottom:6px}
+    .mini-block span{display:block;color:#dfd6cb;line-height:1.76}
+
+    .section{padding:34px 0}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:22px}
+    .section-head h2{margin:0;font-family:'Cormorant Garamond',serif;font-size:clamp(2.2rem,4vw,3.4rem);line-height:.95}
+    .section-head p{margin:10px 0 0;color:#d8d0c6;line-height:1.82;max-width:620px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+    .grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+
+    .card{
+      padding:24px;border-radius:24px;position:relative;overflow:hidden;
+      background:linear-gradient(180deg, rgba(21,25,35,.84), rgba(12,15,21,.95));
+      border:1px solid rgba(255,255,255,.08);
+      box-shadow:var(--glow), inset 0 1px 0 rgba(255,255,255,.05);
+      transition:transform .4s ease, border-color .4s ease, box-shadow .4s ease, background .4s ease
+    }
+    .card::before{content:"";position:absolute;inset:-1px;opacity:0;background:linear-gradient(120deg, transparent 0%, rgba(255,255,255,.07) 40%, rgba(223,186,139,.15) 50%, transparent 60%);transform:translateX(-120%);transition:opacity .3s ease}
+    .card:hover::before{opacity:1;animation:borderDance 1.15s ease}
+    .card:hover{transform:translateY(-8px);border-color:rgba(223,186,139,.18);box-shadow:0 24px 48px rgba(0,0,0,.35), 0 0 38px rgba(223,186,139,.08)}
+    .card h3,.card h4{margin:0 0 12px;font-size:1.34rem;font-family:'Cormorant Garamond',serif}
+    .card p{margin:0;color:#ddd6cc;line-height:1.82;font-size:.97rem}
+    .card .tag{display:inline-flex;padding:8px 12px;border-radius:999px;background:rgba(223,186,139,.1);border:1px solid rgba(223,186,139,.16);font-size:.78rem;font-weight:700;color:var(--gold-2);letter-spacing:.12em;text-transform:uppercase;margin-bottom:14px}
+
+    .service-list{display:grid;gap:14px;margin-top:14px}
+    .service-line{display:flex;align-items:flex-start;gap:12px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.06)}
+    .service-line:last-child{border-bottom:0;padding-bottom:0}
+    .dot{flex:0 0 auto;width:10px;height:10px;border-radius:50%;margin-top:9px;background:linear-gradient(135deg,var(--gold-2),var(--rose));box-shadow:0 0 16px rgba(223,186,139,.7)}
+
+    .hours{display:grid;gap:12px}
+    .hour-row{display:grid;grid-template-columns:1fr auto;gap:12px;padding:16px 18px;border-radius:18px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.06)}
+    .hour-row strong{font-size:.95rem}
+    .hour-row span{color:#ddd6cb}
+
+    .gallery-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:18px;min-height:460px}
+    .gallery-card{position:relative;border-radius:28px;overflow:hidden;border:1px solid rgba(255,255,255,.08);box-shadow:var(--glow)}
+    .gallery-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg, rgba(0,0,0,.02) 0%, rgba(6,7,9,.22) 48%, rgba(8,9,12,.82) 100%)}
+    .gallery-card img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease,filter .5s ease;filter:saturate(.95) contrast(1.04) brightness(.92)}
+    .gallery-card:hover img{transform:scale(1.1);filter:saturate(1.05) contrast(1.08) brightness(1)}
+    .gallery-label{position:absolute;left:22px;bottom:22px;z-index:2;max-width:80%}
+    .gallery-label strong{display:block;font-size:1.6rem;font-family:'Cormorant Garamond',serif;margin-bottom:8px}
+    .gallery-label span{display:block;color:#ece4d9;line-height:1.72}
+
+    .quote-band{
+      padding:34px;border-radius:32px;
+      background:linear-gradient(135deg, rgba(223,186,139,.11), rgba(240,184,201,.08), rgba(255,255,255,.03));
+      border:1px solid rgba(255,255,255,.1);
+      box-shadow:var(--glow), inset 0 1px 0 rgba(255,255,255,.07);
+      animation:slowFloat 6s ease-in-out infinite;
+    }
+    .quote-band h3{margin:0;font-size:2rem;font-family:'Cormorant Garamond',serif}
+    .quote-band p{margin:12px 0 0;color:#ddd4c8;line-height:1.84;max-width:760px}
+
+    .review-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+    .review-card{padding:24px;border-radius:24px;background:linear-gradient(180deg, rgba(21,25,35,.86), rgba(10,13,18,.95));border:1px solid rgba(255,255,255,.08);box-shadow:var(--glow)}
+    .review-top{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:14px}
+    .stars{letter-spacing:.25em;color:#f0d6a8}
+    .review-card p{margin:0;color:#ddd4ca;line-height:1.8}
+    .review-card strong{font-size:1rem}
+
+    .faq{display:grid;gap:14px}
+    details{border-radius:20px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);padding:18px 20px;transition:border-color .28s ease, background .28s ease}
+    details[open]{border-color:rgba(223,186,139,.18);background:rgba(255,255,255,.045)}
+    summary{cursor:pointer;list-style:none;font-weight:700}
+    summary::-webkit-details-marker{display:none}
+    details p{margin:14px 0 0;color:#ddd4ca;line-height:1.8}
+
+    .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:18px}
+    .contact-card{padding:28px;border-radius:28px}
+    .contact-item{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.06)}
+    .contact-item:last-child{border-bottom:0;padding-bottom:0}
+    .contact-item strong{display:block;font-size:.9rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-2);margin-bottom:8px}
+    .contact-item span,.contact-item a{color:#ddd6cc;line-height:1.76;word-break:break-word}
+    .map-wrap{overflow:hidden;border-radius:28px;border:1px solid rgba(255,255,255,.08);box-shadow:var(--glow);min-height:100%}
+    .map-wrap iframe{display:block;width:100%;height:100%;min-height:480px;border:0;filter:grayscale(1) contrast(1.05) brightness(.82)}
+
+    .cta-band{
+      padding:34px;border-radius:32px;
+      background:linear-gradient(135deg, rgba(223,186,139,.14), rgba(255,255,255,.04), rgba(240,184,201,.08));
+      border:1px solid rgba(255,255,255,.1);
+      box-shadow:var(--glow), inset 0 1px 0 rgba(255,255,255,.07);
+      animation:slowFloat 6s ease-in-out infinite;
+    }
+    .cta-band h3{margin:0;font-size:2rem;font-family:'Cormorant Garamond',serif}
+    .cta-band p{margin:10px 0 0;color:#ddd6cc;line-height:1.8;max-width:720px}
+    .cta-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:22px}
+
+    footer{padding:26px 0 110px;color:#cfc7bc}
+    .footer-box{padding:22px 24px;border-radius:24px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.06);display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}
+    .footer-box p{margin:0;line-height:1.76}
+    .footer-box a{color:var(--gold-2)}
+
+    .floating-bar{
+      position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:90;
+      width:min(calc(100% - 14px), 880px);padding:8px;border-radius:22px;
+      background:rgba(8,10,14,.76);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.08);
+      box-shadow:0 24px 46px rgba(0,0,0,.34)
+    }
+    .floating-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+    .floating-grid .btn{min-height:58px;padding-inline:14px;font-size:.95rem}
+
+    .reveal{opacity:0;transform:translateY(42px) scale(.97);filter:blur(10px);transition:opacity 1.15s cubic-bezier(.22,1,.36,1), transform 1.15s cubic-bezier(.22,1,.36,1), filter 1.15s ease}
+    .reveal-left{opacity:0;transform:translateX(-56px) scale(.98);filter:blur(10px);transition:opacity 1.15s cubic-bezier(.22,1,.36,1), transform 1.15s cubic-bezier(.22,1,.36,1), filter 1.15s ease}
+    .reveal-right{opacity:0;transform:translateX(56px) scale(.98);filter:blur(10px);transition:opacity 1.15s cubic-bezier(.22,1,.36,1), transform 1.15s cubic-bezier(.22,1,.36,1), filter 1.15s ease}
+    .visible{opacity:1 !important;transform:none !important;filter:blur(0) !important}
+
+    @keyframes twinkle{0%{opacity:.35;transform:scale(1)}100%{opacity:.95;transform:scale(1.01)}}
+    @keyframes nebula{0%{opacity:.28;transform:translate3d(0,0,0) scale(1)}100%{opacity:.42;transform:translate3d(16px,-12px,0) scale(1.04)}}
+    @keyframes shimmerFlow{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+    @keyframes heroPulse{0%{opacity:.34;transform:scale(.96)}50%{opacity:.62;transform:scale(1.04)}100%{opacity:.4;transform:scale(.98)}}
+    @keyframes heroZoom{0%{transform:scale(1.05)}100%{transform:scale(1.12)}}
+    @keyframes fadeRise{0%{opacity:0;transform:translateY(34px)}100%{opacity:1;transform:translateY(0)}}
+    @keyframes slowFloat{0%{transform:translateY(0)}50%{transform:translateY(-10px)}100%{transform:translateY(0)}}
+    @keyframes statGlow{0%{box-shadow:0 0 0 rgba(223,186,139,0), inset 0 1px 0 rgba(255,255,255,.06)}50%{box-shadow:0 0 36px rgba(223,186,139,.18), inset 0 1px 0 rgba(255,255,255,.08)}100%{box-shadow:0 0 0 rgba(223,186,139,0), inset 0 1px 0 rgba(255,255,255,.06)}}
+    @keyframes borderDance{0%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
+    @keyframes starFly{0%{transform:translate3d(0,0,0) rotate(-28deg) scaleX(.45);opacity:0}8%{opacity:1}38%{transform:translate3d(-360px,230px,0) rotate(-28deg) scaleX(1.22)}48%,100%{opacity:0;transform:translate3d(-520px,340px,0) rotate(-28deg) scaleX(1)}}
+
+    @media (max-width:1120px){
+      .hero-grid,.contact-grid,.grid-3,.review-grid,.gallery-grid,.grid-2{grid-template-columns:1fr}
+      .hero-side{grid-template-rows:auto}
+      .map-wrap iframe{min-height:380px}
+    }
+
+    @media (max-width:860px){
+      .nav-links{display:none}
+      .nav-cta .btn-outline{display:none}
+      .hero-main{min-height:auto;padding:28px}
+      .panel{padding:22px}
+      .hero h1{font-size:clamp(2.9rem,12vw,4.8rem)}
+      .hero-stats{grid-template-columns:1fr}
+      .section{padding:28px 0}
+    }
+
+    @media (max-width:560px){
+      .container{width:min(calc(100% - 20px),var(--max))}
+      .brand-mark{width:42px;height:42px;border-radius:14px}
+      .brand-text strong{font-size:.98rem}
+      .brand-text span{font-size:.68rem;letter-spacing:.15em}
+      .hero{padding-top:20px}
+      .hero-main{padding:22px;border-radius:26px}
+      .hero h1{font-size:clamp(2.65rem,12vw,4.1rem)}
+      .hero p{font-size:.98rem;line-height:1.84;padding:16px 16px}
+      .hero .note{font-size:1.7rem}
+      .section-head h2,.panel h3,.quote-band h3,.cta-band h3{font-size:1.95rem}
+      .btn,.floating-grid .btn{min-height:54px;padding-inline:18px}
+      .floating-bar{bottom:8px;padding:6px;border-radius:18px;width:min(calc(100% - 10px),880px)}
+      .floating-grid{grid-template-columns:1fr}
+      .shooting-stars span{width:180px}
+      footer{padding-bottom:210px}
+    }
+  </style>
+</head>
+<body>
+  <div class="nav-wrap" id="navbar">
+    <div class="container nav">
+      <a href="#anasayfa" class="brand">
+        <div class="brand-mark">D</div>
+        <div class="brand-text">
+          <strong>Dileğimsin Kuaför</strong>
+          <span>eyüp yeşilpınar kadın kuaförü</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#anasayfa">anasayfa</a>
+        <a href="#hizmetler">hizmetler</a>
+        <a href="#galeri">galeri</a>
+        <a href="#yorumlar">yorumlar</a>
+        <a href="#iletisim">iletişim</a>
+      </nav>
+      <div class="nav-cta">
+        <a class="btn btn-outline" href="https://www.instagram.com/dilegimsinkuafor/" target="_blank" rel="noopener">instagram</a>
+        <a class="btn btn-primary" href="https://wa.me/905320523685?text=Merhaba%20Dile%C4%9Fimsin%20Kuaf%C3%B6r%20i%C3%A7in%20randevu%20almak%20istiyorum">randevu al</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero" id="anasayfa">
+      <div class="container hero-grid">
+        <article class="hero-main glass reveal-left">
+          <div class="shooting-stars" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <span class="eyebrow">güvenilir hijyenik işine aşık salon</span>
+          <h1>yeşilpınarda <span>ışıltılı güçlü aksiyon</span> isteyenlerin adresi</h1>
+          <span class="note">gösteriş değil sonuç sevenler için</span>
+          <p>
+            profesyonel saç boyama ombre kesim keratin bakım gelin saçı cilt bakım lazer ve g5 hizmetlerini güven veren bir salon deneyimiyle buluşturan dileğimsin kuaför güçlü ilk izlenim net bilgi ve hızlı iletişim ile ziyaretçiyi doğrudan randevuya taşır
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://wa.me/905320523685?text=Merhaba%20Dile%C4%9Fimsin%20Kuaf%C3%B6r%20i%C3%A7in%20randevu%20almak%20istiyorum">randevu al whatsapp</a>
+            <a class="btn btn-outline" href="tel:+905320523685">hemen ara</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <strong>3 9</strong>
+              <span>71 yorum ile ilk bakışta sosyal kanıt etkisi oluşturan görünür güven alanı</span>
+            </div>
+            <div class="stat">
+              <strong>eyüp</strong>
+              <span>yeşilpınar konumuyla mahalleye yakın sıcak ama düzenli salon deneyimi</span>
+            </div>
+            <div class="stat">
+              <strong>09 00 20 30</strong>
+              <span>geniş gün akışıyla saç ve güzellik randevusunu planlamayı kolaylaştıran saat yapısı</span>
+            </div>
+          </div>
+        </article>
+
+        <aside class="hero-side">
+          <article class="panel glass reveal-right">
+            <h3>ilk bakışta güven veren düzen</h3>
+            <p>puan yorum hizmetler ve iletişim alanları kararı hızlandıracak şekilde temiz ve net bir akışla yerleştirildi böylece kullanıcı ne yapacağını anında anlar</p>
+            <div class="mini-list">
+              <div class="mini-block">
+                <strong>ilk anda güven oluşturan etki</strong>
+                <span>güçlü başlıklar görünür randevu butonları ve premium yerleşim ziyaretçiye doğru yerde olduğunu hissettirir ve iletişimi kolaylaştırır</span>
+              </div>
+              <div class="mini-block">
+                <strong>premium ama okunur yapı</strong>
+                <span>abartı değil kalite hissi veren renk kontrast boşluk ve tipografi kullanımı ile sayfa temiz durur</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="panel glass reveal-right">
+            <h3>öne çıkan hizmetler</h3>
+            <p>yeşilpınar çevresinde kadın müşterinin en çok aradığı bakım ve dönüşüm işlemleri tek bakışta net görünür şekilde sunuldu</p>
+            <div class="service-list">
+              <div class="service-line"><span class="dot"></span><div><strong>saç boyama ve ombre</strong><span>yüz tonuna ve stile göre daha canlı daha bakımlı ve daha seçkin bir görünüm</span></div></div>
+              <div class="service-line"><span class="dot"></span><div><strong>kesim ve şekillendirme</strong><span>yüze uygun form temiz bitiş ve günlük kullanımda rahat duran profesyonel sonuç</span></div></div>
+              <div class="service-line"><span class="dot"></span><div><strong>keratin ve bakım</strong><span>yıpranmış görünümü toparlayan daha parlak daha güçlü ve daha pürüzsüz saç etkisi</span></div></div>
+              <div class="service-line"><span class="dot"></span><div><strong>gelin saçı ve güzellik</strong><span>özel günlerde kusursuz görünüm isteyenler için özenli hazırlık ve güçlü son dokunuş</span></div></div>
+            </div>
+          </article>
+
+          <article class="panel glass reveal-right">
+            <h3>çalışma saatleri ve hızlı planlama</h3>
+            <p>ziyaretçi uygun gününü hızlıca seçsin diye saat bilgileri sade ve güven veren biçimde düzenlendi</p>
+          </article>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="hizmetler">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <h2>ziyaretçiyi randevuya götüren net akış</h2>
+            <p>site yalnızca şık görünmek için değil kullanıcıyı önce güvene sonra hizmetlere sonra doğrudan iletişime götüren temiz bir akışla hazırlandı</p>
+          </div>
+        </div>
+        <div class="grid-3">
+          <article class="card reveal-left">
+            <span class="tag">ilk etki</span>
+            <h3>güven veren ilk izlenim</h3>
+            <p>71 yorum görünür iletişim ve temiz sunum sayesinde kullanıcı daha ilk ekranda salonun güven veren ve düzenli bir salon olduğunu hisseder</p>
+          </article>
+          <article class="card reveal">
+            <span class="tag">net içerik akışı</span>
+            <h3>okuması kolay premium yapı</h3>
+            <p>karmaşık bloklar yerine sade içerik sırası kuruldu böylece kullanıcı aradığını hemen görür ve karar süreci daha rahat ilerler</p>
+          </article>
+          <article class="card reveal-right">
+            <span class="tag">dönüşüm</span>
+            <h3>iletişim alanları görünür noktada</h3>
+            <p>randevu al whatsapp ve hemen ara alanları sayfanın en görünür noktalarına taşınarak karar anında iletişimi kolaylaştırır ve zaman kaybını azaltır</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <article class="card reveal-left">
+          <div class="tag">kadın kuaförü</div>
+          <h3>saç boyama ombre ve kesimde güçlü görünüm</h3>
+          <p>renk geçişleri parlaklık dengesi ve doğru form ile daha bakımlı daha canlı ve daha modern bir sonuç isteyenler için net hizmet çizgisi oluşturuldu</p>
+        </article>
+        <article class="card reveal-right">
+          <div class="tag">güzellik alanı</div>
+          <h3>cilt bakım lazer ve g5 ile tamamlanan bakım deneyimi</h3>
+          <p>tek adreste birden fazla bakım ihtiyacını karşılayabilmek ziyaretçinin gözünde salonu daha güçlü daha pratik ve daha tercih edilir hale getirir</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <h2>premium sunulan öne çıkan hizmetler</h2>
+            <p>işletmenin verdiği hizmetler müşterinin gözünde daha değerli ve daha net hissedilsin diye güçlü ama doğal bir dille kurgulandı</p>
+          </div>
+        </div>
+        <div class="grid-3">
+          <article class="card reveal-left">
+            <div class="tag">renk uzmanlığı</div>
+            <h3>saç boyama ve ombre</h3>
+            <p>tene ve saç yapısına uygun doğru ton seçimiyle daha canlı daha sofistike ve dikkat çeken bir görünüm hedeflenir</p>
+          </article>
+          <article class="card reveal">
+            <div class="tag">bakım etkisi</div>
+            <h3>keratin bakım ve şekillendirme</h3>
+            <p>kuruluk kabarma ve mat görünüm yaşayan saçlarda daha toparlanmış daha parlak ve daha düzenli bir bitiş oluşturur</p>
+          </article>
+          <article class="card reveal-right">
+            <div class="tag">özel gün</div>
+            <h3>gelin saçı ve hazırlık dokunuşları</h3>
+            <p>özel günlerde kusursuz görünmek isteyenler için sakin ama özenli hazırlıkla daha güçlü bir final etkisi sunulur</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="galeri">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <h2>görsel etki alanı</h2>
+            <p>gerçek salon görselleri ve işlem sonuçları bu alanlara eklendiğinde ziyaretçinin güveni hızla yükselir ve randevu kararı daha kolay oluşur</p>
+          </div>
+        </div>
+        <div class="gallery-grid reveal">
+          <article class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=1200&q=80" alt="Dileğimsin Kuaför saç uygulaması" />
+            <div class="gallery-label">
+              <strong>renk dönüşümü</strong>
+              <span>bakımlı parlak ve daha güçlü görünüm isteyenler için premium sonuç hissi</span>
+            </div>
+          </article>
+          <article class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=900&q=80" alt="Dileğimsin Kuaför ombre uygulaması" />
+            <div class="gallery-label">
+              <strong>ombre</strong>
+              <span>yumuşak geçişler temiz bitiş</span>
+            </div>
+          </article>
+          <article class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=80" alt="Dileğimsin Kuaför bakım ve güzellik alanı" />
+            <div class="gallery-label">
+              <strong>bakım alanı</strong>
+              <span>tek yerde birden fazla hizmet</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="quote-band reveal">
+          <h3>şova değil işine aşık bir salon</h3>
+          <p>işletmenin kendi dili korunarak daha premium bir his verildi güvenilir hijyenik ve sonuç odaklı bu yaklaşım ziyaretçinin gözünde reklam kokmayan ama güçlü duran bir marka etkisi oluşturur</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="yorumlar">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <h2>güven veren yorum alanı</h2>
+            <p>3 9 puan ve 71 yorum düzenli bir salon geçmişi ve görünür müşteri deneyimi sunduğu için ilk kez gelen kullanıcıda güçlü bir güven etkisi oluşturur</p>
+          </div>
+        </div>
+        <div class="review-grid">
+          <article class="review-card reveal-left">
+            <div class="review-top"><strong>güvenli ilk temas</strong><span class="stars">★★★★★</span></div>
+            <p>puan yorum ve iletişim bilgilerinin tek sayfada net görünmesi kullanıcıyı daha rahat hissettirir ve randevu ihtimalini yükseltir</p>
+          </article>
+          <article class="review-card reveal">
+            <div class="review-top"><strong>güçlü referans hissi</strong><span class="stars">★★★★★</span></div>
+            <p>71 yorum aktif müşteri hareketi olduğu izlenimi verir bu da salonun tercih edildiğini ve işin sürdüğünü açıkça gösterir</p>
+          </article>
+          <article class="review-card reveal-right">
+            <div class="review-top"><strong>iletişime hazır yapı</strong><span class="stars">★★★★★</span></div>
+            <p>yorumlardan sonra gelen görünür butonlar kullanıcının karar anında rahatça iletişime geçmesini kolaylaştırır</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <article class="card reveal-left">
+          <h3>çalışma saatleri</h3>
+          <div class="hours">
+            <div class="hour-row"><strong>çarşamba</strong><span>09:00 – 20:30</span></div>
+            <div class="hour-row"><strong>perşembe</strong><span>09:00 – 20:30</span></div>
+            <div class="hour-row"><strong>cuma</strong><span>08:30 – 20:30</span></div>
+            <div class="hour-row"><strong>cumartesi</strong><span>09:00 – 20:30</span></div>
+            <div class="hour-row"><strong>pazar</strong><span>09:00 – 20:30</span></div>
+            <div class="hour-row"><strong>pazartesi</strong><span>kapalı</span></div>
+            <div class="hour-row"><strong>salı</strong><span>09:00 – 20:30</span></div>
+          </div>
+        </article>
+        <article class="card reveal-right">
+          <h3>randevu için doğru an şimdi</h3>
+          <p>güçlü ilk izlenim premium metinler görünür iletişim ve hızlı aksiyon butonları sayesinde ziyaretçi beklemeden whatsapp ya da arama tarafına geçebilir</p>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="https://wa.me/905320523685?text=Merhaba%20Dile%C4%9Fimsin%20Kuaf%C3%B6r%20i%C3%A7in%20randevu%20almak%20istiyorum">randevu al</a>
+            <a class="btn btn-outline" href="tel:+905320523685">hemen ara</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <h2>sık sorulanlar</h2>
+            <p>kararsız kalan ziyaretçi için kısa net ve güven veren cevaplar iletişime geçme sürecini kolaylaştırır</p>
+          </div>
+        </div>
+        <div class="faq reveal">
+          <details>
+            <summary>hangi hizmetler için randevu alınabiliyor</summary>
+            <p>saç boyama ombre kesim keratin bakım gelin saçı cilt bakım lazer ve g5 hizmetleri için iletişime geçerek uygun saat planlanabilir</p>
+          </details>
+          <details>
+            <summary>salon nerede bulunuyor</summary>
+            <p>dileğimsin kuaför eyüp yeşilpınar ortanca sokak tarafında yer alıyor konum sayfanın iletişim bölümünde direkt açılabilir biçimde bulunuyor</p>
+          </details>
+          <details>
+            <summary>whatsapp üzerinden randevu almak mümkün mü</summary>
+            <p>evet sayfadaki randevu al whatsapp butonları üzerinden direkt mesaj gönderip hızlı şekilde uygun saat sorulabilir</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="iletisim">
+      <div class="container contact-grid">
+        <article class="contact-card glass reveal-left">
+          <div class="section-head" style="margin-bottom:8px">
+            <div>
+              <h2>iletişim ve konum</h2>
+              <p>tek sayfada net iletişim alanı kullanıcıya güven verir ve karar sürecini hızlandırır</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <strong>telefon</strong>
+            <a href="tel:+905320523685">0532 052 36 85</a>
+          </div>
+          <div class="contact-item">
+            <strong>whatsapp</strong>
+            <a href="https://wa.me/905320523685?text=Merhaba%20Dile%C4%9Fimsin%20Kuaf%C3%B6r%20i%C3%A7in%20randevu%20almak%20istiyorum">randevu için direkt mesaj gönder</a>
+          </div>
+          <div class="contact-item">
+            <strong>adres</strong>
+            <span>Yeşilpınar, Ortanca Sk., 34065 Eyüpsultan / İstanbul</span>
+          </div>
+          <div class="contact-item">
+            <strong>instagram</strong>
+            <a href="https://www.instagram.com/dilegimsinkuafor/" target="_blank" rel="noopener">@dilegimsinkuafor</a>
+          </div>
+          <div class="contact-item">
+            <strong>işletme dili</strong>
+            <span>güvenilir hijyenik şova değil işine aşık bir salon</span>
+          </div>
+        </article>
+
+        <div class="map-wrap reveal-right">
+          <iframe
+            title="Dileğimsin Kuaför Harita"
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Dile%C4%9Fimsin%20Kuaf%C3%B6r%20Ye%C5%9Filp%C4%B1nar%20Ortanca%20Sk%20Ey%C3%BCpsultan%20%C4%B0stanbul&z=16&output=embed"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-band reveal">
+          <h3>karar verildiğinde zaman kaybetmeden ulaşılabilsin diye kurgulandı</h3>
+          <p>bu yapı instagramdan gelen kullanıcıyı da haritadan gelen kullanıcıyı da doğrudan iletişime taşımak için kurgulandı şimdi uygun saat için kolayca ulaşmak yeterli</p>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="https://wa.me/905320523685?text=Merhaba%20Dile%C4%9Fimsin%20Kuaf%C3%B6r%20i%C3%A7in%20randevu%20almak%20istiyorum">randevu al whatsapp</a>
+            <a class="btn btn-outline" href="tel:+905320523685">hemen ara</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-box">
+        <p><strong>Dileğimsin Kuaför</strong><br>Eyüp Yeşilpınar'da saç ve güzellik hizmetlerinde güven veren premium dijital vitrin</p>
+        <p><a href="https://www.instagram.com/dilegimsinkuafor/" target="_blank" rel="noopener">instagram</a> · <a href="tel:+905320523685">telefon</a> · <a href="https://wa.me/905320523685?text=Merhaba%20Dile%C4%9Fimsin%20Kuaf%C3%B6r%20i%C3%A7in%20randevu%20almak%20istiyorum">whatsapp</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="floating-bar">
+    <div class="floating-grid">
+      <a class="btn btn-primary" href="https://wa.me/905320523685?text=Merhaba%20Dile%C4%9Fimsin%20Kuaf%C3%B6r%20i%C3%A7in%20randevu%20almak%20istiyorum">randevu al</a>
+      <a class="btn btn-outline" href="https://wa.me/905320523685?text=Merhaba%20Dile%C4%9Fimsin%20Kuaf%C3%B6r%20i%C3%A7in%20randevu%20almak%20istiyorum">whatsapp</a>
+      <a class="btn btn-outline" href="tel:+905320523685">hemen ara</a>
+    </div>
+  </div>
+
+  <script>
+    const reveals = document.querySelectorAll('.reveal, .reveal-left, .reveal-right')
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(entry=>{
+        if(entry.isIntersecting){
+          entry.target.classList.add('visible')
+          io.unobserve(entry.target)
+        }
+      })
+    },{threshold:.14})
+    reveals.forEach(el=>io.observe(el))
+
+    let lastY = window.scrollY
+    const nav = document.getElementById('navbar')
+    window.addEventListener('scroll',()=>{
+      const currentY = window.scrollY
+      if(currentY > 20) nav.classList.add('scrolled')
+      else nav.classList.remove('scrolled')
+      if(currentY > lastY && currentY > 120) nav.classList.add('hide')
+      else nav.classList.remove('hide')
+      lastY = currentY
+    },{passive:true})
+
+    const heroMain = document.querySelector('.hero-main')
+    window.addEventListener('mousemove',(e)=>{
+      if(window.innerWidth < 900 || !heroMain) return
+      const x = (e.clientX / window.innerWidth - .5) * 12
+      const y = (e.clientY / window.innerHeight - .5) * 12
+      heroMain.style.transform = `translate3d(${x * -.45}px, ${y * -.45}px, 0)`
+    },{passive:true})
+
+    document.querySelectorAll('.hour-row').forEach((row,index)=>{
+      row.style.animation = `fadeRise .8s cubic-bezier(.22,1,.36,1) both ${0.15 + index * 0.06}s`
+    })
+
+    document.querySelectorAll('details').forEach(item=>{
+      item.addEventListener('toggle',()=>{
+        if(item.open){
+          document.querySelectorAll('details').forEach(other=>{
+            if(other !== item) other.open = false
+          })
+        }
+      })
+    })
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HairSalon",
+    "name": "Dileğimsin Kuaför",
+    "image": "https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=1600&q=80",
+    "telephone": "+90 532 052 36 85",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Yeşilpınar, Ortanca Sk.",
+      "addressLocality": "Eyüpsultan",
+      "addressRegion": "İstanbul",
+      "postalCode": "34065",
+      "addressCountry": "TR"
+    },
+    "sameAs": [
+      "https://www.instagram.com/dilegimsinkuafor/"
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "3.9",
+      "reviewCount": "71"
+    },
+    "openingHoursSpecification": [
+      {"@type":"OpeningHoursSpecification","dayOfWeek":"Wednesday","opens":"09:00","closes":"20:30"},
+      {"@type":"OpeningHoursSpecification","dayOfWeek":"Thursday","opens":"09:00","closes":"20:30"},
+      {"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"08:30","closes":"20:30"},
+      {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"20:30"},
+      {"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"09:00","closes":"20:30"},
+      {"@type":"OpeningHoursSpecification","dayOfWeek":"Tuesday","opens":"09:00","closes":"20:30"}
+    ]
+  }
+  </script>
+</body>
+</html>
